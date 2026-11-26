@@ -40,6 +40,31 @@ Many bike rental shops still use notebooks. This causes mistakes in rental cost,
 - Version control: one Git branch per member, pull requests before merging
 - Testing: manual test cases for login, sign up, booking, delivery and dashboards
 
+## UI / UX Design
+
+The interface was designed in **Figma** as mobile-first screens, then built as HTML pages (Login.html, SignUp(Customer).html, Edit Profile.html and others).
+
+**Design approach**
+
+- **One screen per role:** Customer, Admin, Rental Manager and Sales Staff each get their own dashboard, so users only see what they need.
+- **Bottom navigation:** each role has a tab bar for its main pages. For example, the manager has Dashboard, Bikes, Bookings, Active Rentals and Logs.
+- **Status colours:** green means Available, Active or Approved. Yellow means Pending. Red means Rejected or Cancelled. This lets staff read a booking at a glance.
+- **Cards and lists:** bikes, bookings, deliveries and tasks are shown as simple cards.
+- **Empty states:** screens with no data show a clear message, such as "No bikes yet" or "No bookings yet".
+- **Short forms:** sign up, add bike, add customer, add staff and add manager are single-column forms with clear labels and Add / Cancel buttons.
+- **Quick access:** the admin dashboard has shortcut buttons to Customers, Staff, Inventory, Bookings and Reports.
+
+**Screens designed**
+
+| Role | Screens |
+|---|---|
+| Customer | Login, Create Account, Browse Bikes (with category filter), Dashboard, Confirm Booking |
+| Admin | Dashboard, Customer Management, Add Customer, Staff Management, Add Manager, Add Staff, Booking & Rental Monitoring, Reports |
+| Rental Manager | Dashboard, Bike Inventory, Bookings, Active Rentals, Activity Logs, Report & Analytics |
+| Sales Staff | Dashboard, Delivery Management, My Tasks, Profile & Settings |
+
+The wireframes are in the project report, Section 4 (pages 22 to 28): [Final Version2.pdf](Final%20Version2.pdf)
+
 ## Team (Group, Section U)
 
 | Name | ID |
