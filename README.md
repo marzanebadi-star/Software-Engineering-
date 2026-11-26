@@ -40,7 +40,7 @@ Many bike rental shops still use notebooks. This causes mistakes in rental cost,
 - Version control: one Git branch per member, pull requests before merging
 - Testing: manual test cases for login, sign up, booking, delivery and dashboards
 
-## Team (Group Python, Section U)
+## Team (Group, Section U)
 
 | Name | ID |
 |---|---|
