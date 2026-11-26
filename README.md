@@ -63,7 +63,6 @@ The interface was designed in **Figma** as mobile-first screens, then built as H
 | Rental Manager | Dashboard, Bike Inventory, Bookings, Active Rentals, Activity Logs, Report & Analytics |
 | Sales Staff | Dashboard, Delivery Management, My Tasks, Profile & Settings |
 
-The wireframes are in the project report, Section 4 (pages 22 to 28): [Final Version2.pdf](Final%20Version2.pdf)
 
 ## Team (Group, Section U)
 
